@@ -27,7 +27,7 @@
 
 height_param <- function(DOM.SP, ZONE, HD=NA, QD=NA, DBH=NA){
 
-  if(is.na(DOM.SP) || is.na(ZONE) || is.na(HD) || is.na(QD) || is.na(DBH)){
+  if(anyNA(c(DOM.SP, ZONE, HD, QD)) || anyNA(DBH)){
     warning('Missing input information for height_param module.')
   }
 
@@ -40,3 +40,4 @@ height_param <- function(DOM.SP, ZONE, HD=NA, QD=NA, DBH=NA){
 
   return(hest)
 }
+

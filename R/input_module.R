@@ -129,7 +129,7 @@ input_module <- function(ZONE=NA,
       stop("Please provide information for AD, HD or SI (at least two of these).")
     }
 
-    if(is.na(N)==T && is.na(BA)==T){
+    if(all(is.na(N)) || all(is.na(BA))){
       stop('There is no enough information for simulations, provide with N and BA vectors')
     }
 

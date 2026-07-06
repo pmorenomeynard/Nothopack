@@ -1,11 +1,13 @@
 Package: Nothopack
 Type: Package
 Title: G&Y Forest Simulator for Roble-Rauli-Coigue Stands in Chile
-Version: 1.0.0
-Author: c(
-    person("Salvador", "Gezan", email=forestats.sg@gmail.com", role=c("aut", "cre")),
-    person("Paulo", "Moreno", email=paulo.moreno@ciep.cl", role=c("aut", "cre")),
-    person("Sebastian", "Palmas", email=palmasforest@gmail.com", role="aut")
+Version: 2.0.0
+Authors@R: c(
+    person("Salvador", "Gezan", email = "forestats.sg@gmail.com", role = c("aut", "cre")),
+    person("Paulo", "Moreno", email = "paulo.moreno@ciep.cl", role = "aut"),
+    person("Sebastian", "Palmas", email = "palmasforest@gmail.com", role = "aut"),
+    person("Andres", "Ortega", role = "ctb")
+    )
 Maintainer: Salvador A. Gezan <forestats.sg@gmail.com>
 Description: Nothopack is a Growth and Yield simulator for mixed second-growth forests of 
     Roble-Rauli-Coigue from southern Chile. This simulator has inventory processing, 
