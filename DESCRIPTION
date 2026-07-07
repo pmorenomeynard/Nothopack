@@ -19,6 +19,7 @@ Imports: stats
 SystemRequirements: GNU make
 RoxygenNote: 7.1.1
 Suggests: 
+    shiny,
     knitr,
     rmarkdown,
     testthat
